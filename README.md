@@ -104,6 +104,3 @@ The program calculates the final bill using the following steps:
 
 This project demonstrates the practical application of fundamental C programming concepts by developing a simple restaurant billing and order management system. It provides experience in using structures, functions, arrays, pointers, and file handling to solve a real-world problem.
 
-**Course:** Programming Fundamentals Lab (CSP-121)  
-**University:** Institute of Business Management (IoBM)  
-**Semester:** Fall 2026
